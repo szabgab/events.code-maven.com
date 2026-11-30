@@ -1,187 +1,5 @@
 [
   {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T13:00:00+09:00",
-    "event_url": "https://www.meetup.com/okinawa-wordpress-meetup/events/317445752/",
-    "title": "#8 WordPressフォトウォーク at 首里",
-    "group_name": "Okinawa WordPress Meetup",
-    "group_url": "https://www.meetup.com/okinawa-wordpress-meetup",
-    "data_topics": "web-design,web-development,blogging,wordpress,web-content-management,web-technology",
-    "data_topic_names": "Web Design,Web Development,Blogging,WordPress,Web Content Management,Web Technology",
-    "language": "Japanese",
-    "totalCount": 3
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T04:00:00.000Z",
-    "event_url": "https://luma.com/claude-ne4b",
-    "title": "Sapporo | Claude Meetup",
-    "group_name": "Claude Community Events",
-    "group_url": "https://lu.ma/claudecommunity",
-    "data_topics": "ai",
-    "data_topic_names": "AI",
-    "language": "English",
-    "totalCount": null
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T13:00:00+09:00",
-    "event_url": "https://www.meetup.com/senbado-badminton-table-tennis/events/317395088/",
-    "title": "🏸【11月29日(日)開催】初心者・未経験者歓迎！ゆるく楽しむバドミントン in 越中島😊",
-    "group_name": "Senbado (badminton &table tennis)",
-    "group_url": "https://www.meetup.com/senbado-badminton-table-tennis",
-    "data_topics": "recreational-sports",
-    "data_topic_names": "Recreational Sports",
-    "language": "Japanese",
-    "totalCount": 2
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T04:30:00.000Z",
-    "event_url": "https://luma.com/claude-whye",
-    "title": "Aridagawa | Claude Code Meetup",
-    "group_name": "Claude Community Events",
-    "group_url": "https://lu.ma/claudecommunity",
-    "data_topics": "ai",
-    "data_topic_names": "AI",
-    "language": "English",
-    "totalCount": null
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T14:00:00+09:00",
-    "event_url": "https://www.meetup.com/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E4%B8%AD%E5%9B%BD%E8%AA%9E-%E5%8F%B0%E6%B9%BE-%E4%BA%A4%E6%B5%81%E4%BC%9A/events/317616638/",
-    "title": "🗼Tokyo tower 芝公園 ピクニック 語言交流 20代30代🗼",
-    "group_name": "日本語 & 中国語（台湾） 交流会",
-    "group_url": "https://www.meetup.com/日本語-中国語-台湾-交流会",
-    "data_topics": "culture-exchange,education,japanese,language-culture,language-exchange",
-    "data_topic_names": "Culture Exchange,Education,Japanese,Language & Culture,Language Exchange",
-    "language": "Japanese",
-    "totalCount": 3
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T14:50:00+09:00",
-    "event_url": "https://www.meetup.com/friendsinnagoya/events/316910461/",
-    "title": "Nagoya English Conversation & Japanese Language Exchange☕名古屋英会話 460回目460th",
-    "group_name": "Friends in Nagoya 名古屋で世界の友達作り/英会話コミュニティ",
-    "group_url": "https://www.meetup.com/friendsinnagoya",
-    "data_topics": "social,travel,eating-drinking,coffeehouse,international-friends",
-    "data_topic_names": "Social,Travel,Eating & Drinking,Coffeehouse,International Friends",
-    "language": "Japanese",
-    "totalCount": 48
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T16:00:00+09:00",
-    "event_url": "https://www.meetup.com/smallworld/events/316992221/",
-    "title": "Chatterbox Language Exchange - 名古屋言語交流会🗣️",
-    "group_name": "Small World | International Events in Nagoya",
-    "group_url": "https://www.meetup.com/smallworld",
-    "data_topics": "new-in-town,expat,social-networking,esl-practice,language-exchange",
-    "data_topic_names": "New In Town,Expat,Social Networking,ESL practice,Language Exchange",
-    "language": "Japanese",
-    "totalCount": 63
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T07:00:00.000Z",
-    "event_url": "https://luma.com/claude-ah22",
-    "title": "Fukuoka | Claude Meetup",
-    "group_name": "Claude Community Events",
-    "group_url": "https://lu.ma/claudecommunity",
-    "data_topics": "ai",
-    "data_topic_names": "AI",
-    "language": "English",
-    "totalCount": null
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T17:00:00+08:00",
-    "event_url": "https://www.meetup.com/%E5%A4%9A%E6%89%8D%E5%A4%9A%E8%97%9D-the-brilliant-entertainment-group/events/316836181/",
-    "title": "🍖秋冬燒烤日🔥🍖\n[2911 大美督嘉年華BBQ] 🔥🍖🥘",
-    "group_name": "多才多藝 ~ The Brilliant Entertainment Group",
-    "group_url": "https://www.meetup.com/多才多藝-the-brilliant-entertainment-group",
-    "data_topics": "outdoors,fun-times,eating-drinking",
-    "data_topic_names": "Outdoors,Fun Times,Eating & Drinking",
-    "language": "Chinese",
-    "totalCount": 6
-  },
-  {
-    "card_type": "online",
-    "badge_text": "Online",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T11:30:00.000Z",
-    "event_url": "https://luma.com/claude-4xxl",
-    "title": "Bhopal | Claude Code Workshop for Government Officials",
-    "group_name": "Claude Community Events",
-    "group_url": "https://lu.ma/claudecommunity",
-    "data_topics": "ai",
-    "data_topic_names": "AI",
-    "language": "English",
-    "totalCount": null
-  },
-  {
-    "card_type": "online",
-    "badge_text": "Online",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T18:00:00.000Z",
-    "event_url": "https://luma.com/2d09kkk4",
-    "title": "Everyday date and time handling in Perl with T:: - Eugen Konkov",
-    "group_name": "Perl 🐪 Maven",
-    "group_url": "https://lu.ma/perl-maven",
-    "data_topics": "perl",
-    "data_topic_names": "Perl",
-    "language": "English",
-    "totalCount": null
-  },
-  {
-    "card_type": "online",
-    "badge_text": "Online",
-    "date_str": "2026-11-29",
-    "utc_datetime": "2026-11-29T15:00:00-03:00",
-    "event_url": "https://www.meetup.com/dotnet-sao-paulo/events/317582282/",
-    "title": "[Online] Database Weekend 2026 - 1a edição: SQL Server, PostgreSQL, MySQL...",
-    "group_name": ".NET São Paulo",
-    "group_url": "https://www.meetup.com/dotnet-Sao-Paulo",
-    "data_topics": "-net,c-,open-source,web-development,asp-net,microsoft,software-architecture,ui-ux-design,devops,software-development,microsoft-azure,sql-server",
-    "data_topic_names": ".NET,C#,Open Source,Web Development,ASP.NET,Microsoft,Software Architecture,UI/UX Design,DevOps,Software Development,Microsoft Azure,SQL Server",
-    "language": "Portuguese",
-    "totalCount": 5
-  },
-  {
-    "card_type": "online",
-    "badge_text": "Online",
-    "date_str": "2026-11-30",
-    "utc_datetime": "2026-11-30T12:15:00+13:00",
-    "event_url": "https://www.meetup.com/pythonnz-online/events/317541499/",
-    "title": "Python Practitioners - Special Interest Group (PP-SIG)",
-    "group_name": "Python New Zealand - Online Events",
-    "group_url": "https://www.meetup.com/pythonnz-online",
-    "data_topics": "python,professional-networking,it-professionals,virtual-meetings,computer-programming",
-    "data_topic_names": "Python,Professional Networking,IT Professionals,Virtual Meetings,Computer Programming",
-    "language": "English",
-    "totalCount": 8
-  },
-  {
     "card_type": "online",
     "badge_text": "Online",
     "date_str": "2026-11-30",
@@ -263,7 +81,21 @@
     "data_topics": "database-professionals,open-source,postgresql,sql,database-development",
     "data_topic_names": "Database Professionals,Open Source,PostgreSQL,SQL,Database Development",
     "language": "English",
-    "totalCount": 19
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-11-30",
+    "utc_datetime": "2026-11-30T18:45:00+02:00",
+    "event_url": "https://www.meetup.com/israeli-students-of-objectivism/events/317627286/",
+    "title": "מפגשי העמקה - מבוא לאפיסטמולוגיה אובייקטיביסטית, מפגש 9",
+    "group_name": "Philosophy meetups - Ayn Rand’s students Israel",
+    "group_url": "https://www.meetup.com/israeli-students-of-objectivism",
+    "data_topics": "ayn-rand,political-philosophy,philosophy,intellectual-discussions,critical-thinking",
+    "data_topic_names": "Ayn Rand,Political Philosophy,Philosophy,Intellectual Discussions,Critical Thinking",
+    "language": "Hebrew",
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -305,7 +137,7 @@
     "data_topics": "business-intelligence,data-science,statistical-computing,data-engineering,data-analytics",
     "data_topic_names": "Business Intelligence,Data Science,Statistical Computing,Data Engineering,Data Analytics",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -319,7 +151,21 @@
     "data_topics": "cloud-computing,computer-programming,professional-development,data-management,data-analytics",
     "data_topic_names": "Cloud Computing,Computer Programming,Professional Development,Data Management,Data Analytics",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
+  },
+  {
+    "card_type": "online",
+    "badge_text": "Online",
+    "date_str": "2026-11-30",
+    "utc_datetime": "2026-11-30T21:00:00-03:00",
+    "event_url": "https://www.meetup.com/dotnet-sao-paulo/events/317632911/",
+    "title": "[Online] Maratona .NET Conf 2026: .NET 11, C# 15, ASP.NET Core, IA, Azure...",
+    "group_name": ".NET São Paulo",
+    "group_url": "https://www.meetup.com/dotnet-Sao-Paulo",
+    "data_topics": "-net,c-,open-source,web-development,asp-net,microsoft,software-architecture,ui-ux-design,devops,software-development,microsoft-azure,sql-server",
+    "data_topic_names": ".NET,C#,Open Source,Web Development,ASP.NET,Microsoft,Software Architecture,UI/UX Design,DevOps,Software Development,Microsoft Azure,SQL Server",
+    "language": "Portuguese",
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -347,7 +193,7 @@
     "data_topics": "web-development,philippines,cms-content-management-systems-,php,drupal",
     "data_topic_names": "Web Development,Philippines,CMS (Content Management Systems),PHP,Drupal",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -389,7 +235,7 @@
     "data_topics": "programming-languages,high-scalability-computing,google-developer-group,high-performance-computing,concurrent-programming,golang",
     "data_topic_names": "Programming Languages,High Scalability Computing,Google Developer Group,High Performance Computing,Concurrent Programming,Golang",
     "language": "English",
-    "totalCount": 27
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -403,7 +249,7 @@
     "data_topics": "oracle,apex,oracle-apex-development,low-code,oracle-cloud",
     "data_topic_names": "Oracle,Apex,Oracle APEX Development,Low-Code,Oracle Cloud",
     "language": "Hungarian",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -417,7 +263,7 @@
     "data_topics": "programming-languages,computer-programming,java,jvm-languages,software-development",
     "data_topic_names": "Programming Languages,Computer Programming,Java,JVM Languages,Software Development",
     "language": "Polish",
-    "totalCount": 62
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -431,7 +277,7 @@
     "data_topics": "new-technology,software-development,artificial-intelligence,developer-tools,software-engineering",
     "data_topic_names": "New Technology,Software Development,Artificial Intelligence,Developer Tools,Software Engineering",
     "language": "Italian",
-    "totalCount": 23
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -445,7 +291,7 @@
     "data_topics": "programming-languages,functional-programming,clojure,jvm-languages,lisp",
     "data_topic_names": "Programming Languages,Functional Programming,Clojure,JVM Languages,Lisp",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -473,7 +319,7 @@
     "data_topics": "python,open-source,business-intelligence,big-data,data-management",
     "data_topic_names": "Python,Open Source,Business Intelligence,Big Data,Data Management",
     "language": "English",
-    "totalCount": 232
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -487,7 +333,7 @@
     "data_topics": "open-source,programming-languages,rust",
     "data_topic_names": "Open Source,Programming Languages,Rust",
     "language": "French",
-    "totalCount": 71
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -501,7 +347,7 @@
     "data_topics": "open-source,programming-languages,computer-programming,software-development,rust",
     "data_topic_names": "Open Source,Programming Languages,Computer Programming,Software Development,Rust",
     "language": "English",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -515,7 +361,7 @@
     "data_topics": "web-development,javascript-frameworks,front-end-development,angular,javascript",
     "data_topic_names": "Web Development,JavaScript Frameworks,Front-end Development,Angular,JavaScript",
     "language": "French",
-    "totalCount": 51
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -529,7 +375,7 @@
     "data_topics": "computer-programming,artificial-intelligence-programming",
     "data_topic_names": "Computer Programming,Artificial Intelligence Programming",
     "language": "French",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -557,7 +403,7 @@
     "data_topics": "postgresql,database-integration-migrations",
     "data_topic_names": "PostgreSQL,Database Integration & Migrations",
     "language": "French",
-    "totalCount": 28
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -571,7 +417,7 @@
     "data_topics": "open-source,new-technology,web-development,programming-languages,technology,functional-programming,clojure,jvm-languages,software-development,lisp,scala",
     "data_topic_names": "Open Source,New Technology,Web Development,Programming Languages,Technology,Functional Programming,Clojure,JVM Languages,Software Development,Lisp,Scala",
     "language": "Portuguese",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -585,7 +431,7 @@
     "data_topics": "ruby,web-development,technology,ruby-on-rails,web-technology",
     "data_topic_names": "Ruby,Web Development,Technology,Ruby On Rails,Web Technology",
     "language": "English",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -599,7 +445,7 @@
     "data_topics": "python,professional-networking,software-development,artificial-intelligence",
     "data_topic_names": "Python,Professional Networking,Software Development,Artificial Intelligence",
     "language": "Spanish",
-    "totalCount": 41
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -613,7 +459,7 @@
     "data_topics": "software-development,artificial-intelligence-programming",
     "data_topic_names": "Software Development,Artificial Intelligence Programming",
     "language": "English",
-    "totalCount": 26
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -669,7 +515,7 @@
     "data_topics": "playstation,computer-gaming,console-gaming,afterwork,gta",
     "data_topic_names": "PlayStation,Computer Gaming,Console Gaming,Afterwork,GTA",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -683,7 +529,7 @@
     "data_topics": "open-source,new-technology,web-development,software-development,web-technology",
     "data_topic_names": "Open Source,New Technology,Web Development,Software Development,Web Technology",
     "language": "Czech",
-    "totalCount": 52
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -697,7 +543,7 @@
     "data_topics": "python,compilers,rust",
     "data_topic_names": "Python,Compilers,Rust",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -711,7 +557,7 @@
     "data_topics": "web-development,programming-languages,android-development-operating-systems-technology,mobile-development,functional-programming,computer-programming,java,java-concurrency,jvm-languages,software-development,java-ee,scala,web-technology,java-virtual-machine",
     "data_topic_names": "Web Development,Programming Languages,Android Development Operating Systems Technology,Mobile Development,Functional Programming,Computer Programming,Java,Java Concurrency,JVM Languages,Software Development,Java EE,Scala,Web Technology,Java Virtual Machine",
     "language": "Bokmal",
-    "totalCount": 90
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -725,7 +571,7 @@
     "data_topics": "ruby,computer-programming,scalability,software-engineering",
     "data_topic_names": "Ruby,Computer Programming,Scalability,Software Engineering",
     "language": "Polish",
-    "totalCount": 12
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -739,7 +585,7 @@
     "data_topics": "c-c-,computer-programming,software-development",
     "data_topic_names": "C & C++,Computer Programming,Software Development",
     "language": "German",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -753,7 +599,7 @@
     "data_topics": "programming-languages,functional-programming,compilers,type-systems,ocaml-programming",
     "data_topic_names": "Programming Languages,Functional Programming,Compilers,Type Systems,OCaml Programming",
     "language": "English",
-    "totalCount": 33
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -767,7 +613,7 @@
     "data_topics": "c-c-,open-source,programming-languages,compilers,software-development",
     "data_topic_names": "C & C++,Open Source,Programming Languages,Compilers,Software Development",
     "language": "English",
-    "totalCount": 47
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -781,7 +627,7 @@
     "data_topics": "ruby,open-source,web-development,ruby-on-rails,software-development",
     "data_topic_names": "Ruby,Open Source,Web Development,Ruby On Rails,Software Development",
     "language": "French",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -795,7 +641,7 @@
     "data_topics": "web-design,new-technology,business-intelligence,r-project-for-statistical-computing,web-technology",
     "data_topic_names": "Web Design,New Technology,Business Intelligence,R Project for Statistical Computing,Web Technology",
     "language": "English",
-    "totalCount": 28
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -837,7 +683,7 @@
     "data_topics": "functional-programming,clojure,computer-programming,hobbies",
     "data_topic_names": "Functional Programming,Clojure,Computer Programming,Hobbies",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -851,7 +697,7 @@
     "data_topics": "-net,c-,new-technology,web-development,asp-net,technology,computer-programming,software-development,microsoft-azure,application-development,sql-server,web-technology",
     "data_topic_names": ".NET,C#,New Technology,Web Development,ASP.NET,Technology,Computer Programming,Software Development,Microsoft Azure,Application Development,SQL Server,Web Technology",
     "language": "Spanish",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -865,7 +711,7 @@
     "data_topics": "open-source,programming-languages,computer-programming,observability,golang",
     "data_topic_names": "Open Source,Programming Languages,Computer Programming,Observability,Golang",
     "language": "Spanish",
-    "totalCount": 43
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -879,7 +725,7 @@
     "data_topics": "ruby,open-source,new-technology,postgresql,web-development,computer-programming,ruby-on-rails,software-development,software-qa-and-testing,javascript",
     "data_topic_names": "Ruby,Open Source,New Technology,PostgreSQL,Web Development,Computer Programming,Ruby On Rails,Software Development,Software QA and Testing,JavaScript",
     "language": "English",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -893,7 +739,7 @@
     "data_topics": "computer-programming,software-development,education-technology,rust,rustlang",
     "data_topic_names": "Computer Programming,Software Development,Education & Technology,Rust,Rustlang",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -907,7 +753,7 @@
     "data_topics": "c-c-,new-technology,web-development,programming-languages,functional-programming,computer-programming,esri,software-development,c-c,cpp,web-technology,rust",
     "data_topic_names": "C & C++,New Technology,Web Development,Programming Languages,Functional Programming,Computer Programming,ESRI,Software Development,C & C++,CPP,Web Technology,Rust",
     "language": "English",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -921,7 +767,7 @@
     "data_topics": "python,open-source,web-development,computer-programming,data-visualization,data-science,software-development,data-science-using-python,machine-learning,open-source-python,data-analytics",
     "data_topic_names": "Python,Open Source,Web Development,Computer Programming,Data Visualization,Data Science,Software Development,Data Science using Python,Machine Learning,Open Source Python,Data Analytics",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -935,7 +781,7 @@
     "data_topics": "python,beer-food,ruby-on-rails,beer,javascript",
     "data_topic_names": "Python,Beer & Food,Ruby On Rails,Beer,JavaScript",
     "language": "Spanish",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -949,7 +795,7 @@
     "data_topics": "ruby,open-source,internet-professionals,web-development,technology,computer-programming,ruby-on-rails,software-development,sinatra-ruby-framework,web-technology",
     "data_topic_names": "Ruby,Open Source,Internet Professionals,Web Development,Technology,Computer Programming,Ruby On Rails,Software Development,Sinatra Ruby Framework,Web Technology",
     "language": "Spanish",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -963,7 +809,7 @@
     "data_topics": "web-development,html-css,nodejs,javascript",
     "data_topic_names": "Web Development,HTML & CSS,nodeJS,JavaScript",
     "language": "Spanish",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -977,7 +823,7 @@
     "data_topics": "css,jquery,programming-languages,html-css,html5,css3,javascript-frameworks,javascript-libraries,nodejs,javascript",
     "data_topic_names": "CSS,JQuery,Programming Languages,HTML & CSS,HTML5,CSS3,JavaScript Frameworks,JavaScript Libraries,nodeJS,JavaScript",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1019,7 +865,7 @@
     "data_topics": "web-development,front-end-development,software-development,web-technology,javascript",
     "data_topic_names": "Web Development,Front-end Development,Software Development,Web Technology,JavaScript",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1047,7 +893,7 @@
     "data_topics": "database-professionals,database-development,sql-azure",
     "data_topic_names": "Database Professionals,Database Development,SQL Azure",
     "language": "English",
-    "totalCount": 19
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1061,7 +907,7 @@
     "data_topics": "containers",
     "data_topic_names": "Containers",
     "language": "English",
-    "totalCount": 18
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1075,7 +921,7 @@
     "data_topics": "open-source,programming-languages,haskell,functional-programming,clojure,computer-programming,erlang-programming,jvm-languages,software-development,lisp,scala",
     "data_topic_names": "Open Source,Programming Languages,Haskell,Functional Programming,Clojure,Computer Programming,Erlang Programming,JVM Languages,Software Development,Lisp,Scala",
     "language": "English",
-    "totalCount": 22
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1117,7 +963,7 @@
     "data_topics": "culture-exchange,education,japanese,language-culture,language-exchange",
     "data_topic_names": "Culture Exchange,Education,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1131,7 +977,7 @@
     "data_topics": "software-development",
     "data_topic_names": "Software Development",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1159,7 +1005,7 @@
     "data_topics": "web-development,ui-ux-design,javascript-frameworks,ai-and-society,web-technology",
     "data_topic_names": "Web Development,UI/UX Design,JavaScript Frameworks,AI and Society,Web Technology",
     "language": "Polish",
-    "totalCount": 29
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1173,7 +1019,7 @@
     "data_topics": "new-technology,software-development,artificial-intelligence,artificial-intelligence-programming,refactoring",
     "data_topic_names": "New Technology,Software Development,Artificial Intelligence,Artificial Intelligence Programming,Refactoring",
     "language": "Polish",
-    "totalCount": 32
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1187,7 +1033,7 @@
     "data_topics": "mysql,database-professionals,postgresql,database-development,sql-server,data-analytics",
     "data_topic_names": "MySQL,Database Professionals,PostgreSQL,Database Development,SQL Server,Data Analytics",
     "language": "English",
-    "totalCount": 68
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1201,7 +1047,7 @@
     "data_topics": "javascript-frameworks,javascript-libraries,nodejs",
     "data_topic_names": "JavaScript Frameworks,JavaScript Libraries,nodeJS",
     "language": "English",
-    "totalCount": 70
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1215,7 +1061,7 @@
     "data_topics": "database-professionals,data-mining,data-science,machine-learning,big-data",
     "data_topic_names": "Database Professionals,Data Mining,Data Science,Machine Learning,Big Data",
     "language": "Polish",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1229,7 +1075,7 @@
     "data_topics": "java,artificial-intelligence-applications,software-development,artificial-intelligence",
     "data_topic_names": "Java,Artificial Intelligence Applications,Software Development,Artificial Intelligence",
     "language": "English",
-    "totalCount": 29
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1243,7 +1089,7 @@
     "data_topics": "database-professionals,sql,sql-server,data-lakes,information-security",
     "data_topic_names": "Database Professionals,SQL,SQL Server,Data Lakes,Information Security",
     "language": "Polish",
-    "totalCount": 31
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1257,7 +1103,7 @@
     "data_topics": "programming-languages,lean-startup,software-development,geek-culture,golang",
     "data_topic_names": "Programming Languages,Lean Startup,Software Development,Geek Culture,Golang",
     "language": "English",
-    "totalCount": 33
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1299,7 +1145,7 @@
     "data_topics": "microsoft,reporting,microsoft-excel,big-data,data-analytics",
     "data_topic_names": "Microsoft,Reporting,Microsoft Excel,Big Data,Data Analytics",
     "language": "German",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1327,7 +1173,7 @@
     "data_topics": "open-source,web-development,functional-programming,computer-programming,front-end-development,distributed-systems,software-development,education-technology,asynchronous-programming,javascript-applications,backend,nodejs,javascript",
     "data_topic_names": "Open Source,Web Development,Functional Programming,Computer Programming,Front-end Development,Distributed Systems,Software Development,Education & Technology,Asynchronous Programming,JavaScript Applications,Backend,nodeJS,JavaScript",
     "language": "Russian",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1341,7 +1187,7 @@
     "data_topics": "new-technology,software-development,artificial-intelligence-machine-learning-robotics,rust",
     "data_topic_names": "New Technology,Software Development,Artificial Intelligence Machine Learning Robotics,Rust",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1355,7 +1201,7 @@
     "data_topics": "cloud-computing,programming-languages,backend,software-engineering,golang",
     "data_topic_names": "Cloud Computing,Programming Languages,Backend,Software Engineering,Golang",
     "language": "English",
-    "totalCount": 34
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1383,7 +1229,7 @@
     "data_topics": "python,open-source,community,python-web-development,open-source-python",
     "data_topic_names": "Python,Open Source,Community,Python Web Development,Open Source Python",
     "language": "Portuguese",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1397,7 +1243,7 @@
     "data_topics": "open-source,web-development,php-application-development,computer-programming,php",
     "data_topic_names": "Open Source,Web Development,PHP Application Development,Computer Programming,PHP",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1411,7 +1257,7 @@
     "data_topics": "web-development,computer-programming,artificial-intelligence,web-technology,javascript-applications",
     "data_topic_names": "Web Development,Computer Programming,Artificial Intelligence,Web Technology,JavaScript Applications",
     "language": "English",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1439,7 +1285,7 @@
     "data_topics": "java,java-concurrency,artificial-intelligence",
     "data_topic_names": "Java,Java Concurrency,Artificial Intelligence",
     "language": "Portuguese",
-    "totalCount": 21
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1453,7 +1299,7 @@
     "data_topics": "make-new-friends,programming-languages,technology,social-networking,rust",
     "data_topic_names": "Make New Friends,Programming Languages,Technology,Social Networking,Rust",
     "language": "French",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1467,7 +1313,7 @@
     "data_topics": "computer-programming,pair-programming,software-development,leetcode-practice,golang",
     "data_topic_names": "Computer Programming,Pair Programming,Software Development,Leetcode Practice,Golang",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1481,7 +1327,7 @@
     "data_topics": "artificial-intelligence,microsoft-dynamics,microsoft-power-platform",
     "data_topic_names": "Artificial Intelligence,Microsoft Dynamics,Microsoft Power Platform",
     "language": "English",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1495,7 +1341,7 @@
     "data_topics": "computer-programming,lisp,text-editor,integrated-development-environment,emacs-lisp",
     "data_topic_names": "Computer Programming,Lisp,Text Editor,Integrated Development Environment,Emacs Lisp",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1509,7 +1355,7 @@
     "data_topics": "python,road-racing,software-development,data-science-using-python,artificial-intelligence",
     "data_topic_names": "Python,Road Racing,Software Development,Data Science using Python,Artificial Intelligence",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1523,7 +1369,7 @@
     "data_topics": "database-professionals,open-source,postgresql,computer-programming,database-development",
     "data_topic_names": "Database Professionals,Open Source,PostgreSQL,Computer Programming,Database Development",
     "language": "English",
-    "totalCount": 57
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1537,7 +1383,7 @@
     "data_topics": "python,software-development",
     "data_topic_names": "Python,Software Development",
     "language": "English",
-    "totalCount": 21
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1551,7 +1397,7 @@
     "data_topics": "open-source,programming-languages,pair-programming,puzzles,mob-programming",
     "data_topic_names": "Open Source,Programming Languages,Pair Programming,Puzzles,Mob Programming",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1565,7 +1411,7 @@
     "data_topics": "python,software-development,artificial-intelligence,artificial-intelligence-programming,open-source-python",
     "data_topic_names": "Python,Software Development,Artificial Intelligence,Artificial Intelligence Programming,Open Source Python",
     "language": "English",
-    "totalCount": 27
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1579,7 +1425,7 @@
     "data_topics": "business-strategy,venture-capital,professional-networking,entrepreneurship,social-innovation,social-entrepreneurship,startup-businesses,design-thinking,innovation,startup-incubation,technology-startups",
     "data_topic_names": "Business Strategy,Venture Capital,Professional Networking,Entrepreneurship,Social Innovation,Social Entrepreneurship,Startup Businesses,Design Thinking,Innovation,Startup Incubation,Technology Startups",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1593,7 +1439,7 @@
     "data_topics": "ruby,web-development,social-networking,computer-programming,ruby-on-rails",
     "data_topic_names": "Ruby,Web Development,Social Networking,Computer Programming,Ruby On Rails",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1607,7 +1453,7 @@
     "data_topics": "open-source,web-development,technology,agile-project-management,computer-programming,java,software-development",
     "data_topic_names": "Open Source,Web Development,Technology,Agile Project Management,Computer Programming,Java,Software Development",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1621,7 +1467,7 @@
     "data_topics": "culture-exchange,education,japanese,language-culture,language-exchange",
     "data_topic_names": "Culture Exchange,Education,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1635,7 +1481,7 @@
     "data_topics": "open-source,artificial-intelligence,elasticsearch,apache-kafka",
     "data_topic_names": "Open Source,Artificial Intelligence,Elasticsearch,Apache Kafka",
     "language": "English",
-    "totalCount": 30
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1649,7 +1495,7 @@
     "data_topics": "new-technology,philosophy,artificial-intelligence",
     "data_topic_names": "New Technology,Philosophy,Artificial Intelligence",
     "language": "French",
-    "totalCount": 34
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1663,7 +1509,7 @@
     "data_topics": "open-source,web-development,programming-languages,continuous-integration,computer-programming,java,devops,software-development,web-technology,java-virtual-machine",
     "data_topic_names": "Open Source,Web Development,Programming Languages,Continuous Integration,Computer Programming,Java,DevOps,Software Development,Web Technology,Java Virtual Machine",
     "language": "German",
-    "totalCount": 52
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1691,7 +1537,7 @@
     "data_topics": "filemaker,filemaker-database",
     "data_topic_names": "FileMaker,FileMaker Database",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1719,7 +1565,7 @@
     "data_topics": "python,open-source,women-s-empowerment,software-development,pyladies",
     "data_topic_names": "Python,Open Source,Women's Empowerment,Software Development,PyLadies",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1733,7 +1579,7 @@
     "data_topics": "json,artificial-intelligence,mongodb,nosql",
     "data_topic_names": "JSON,Artificial Intelligence,MongoDB,NoSQL",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1747,7 +1593,7 @@
     "data_topics": "python,open-source,computer-programming,software-development,cybersecurity",
     "data_topic_names": "Python,Open Source,Computer Programming,Software Development,Cybersecurity",
     "language": "Italian",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1761,7 +1607,7 @@
     "data_topics": "python,open-source,django,web-development,programming-languages,computer-programming,software-development,python-web-development",
     "data_topic_names": "Python,Open Source,Django,Web Development,Programming Languages,Computer Programming,Software Development,Python Web Development",
     "language": "Greek",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1789,7 +1635,7 @@
     "data_topics": "open-source,programming-languages,functional-programming,computer-programming,software-development,rust",
     "data_topic_names": "Open Source,Programming Languages,Functional Programming,Computer Programming,Software Development,Rust",
     "language": "English",
-    "totalCount": 176
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1803,7 +1649,7 @@
     "data_topics": "-net,c-,open-source,web-development,asp-net,microsoft,software-architecture,ui-ux-design,devops,software-development,microsoft-azure,sql-server",
     "data_topic_names": ".NET,C#,Open Source,Web Development,ASP.NET,Microsoft,Software Architecture,UI/UX Design,DevOps,Software Development,Microsoft Azure,SQL Server",
     "language": "Portuguese",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1817,7 +1663,7 @@
     "data_topics": "software-development,cybersecurity,artificial-intelligence,machine-learning,cloud-infrastructure",
     "data_topic_names": "Software Development,Cybersecurity,Artificial Intelligence,Machine Learning,Cloud Infrastructure",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1845,7 +1691,7 @@
     "data_topics": "python,women-s-business-networking,open-source,django,web-development,women-s-empowerment,computer-programming,software-development,pyladies",
     "data_topic_names": "Python,Women's Business Networking,Open Source,Django,Web Development,Women's Empowerment,Computer Programming,Software Development,PyLadies",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -1859,7 +1705,7 @@
     "data_topics": "buddhist-meditation,spiritual-growth,meditation,kadampa-buddhism,buddhism",
     "data_topic_names": "Buddhist Meditation,Spiritual Growth,Meditation,Kadampa Buddhism,Buddhism",
     "language": "Japanese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1873,7 +1719,7 @@
     "data_topics": "open-source,java,artificial-intelligence,java-virtual-machine",
     "data_topic_names": "Open Source,Java,Artificial Intelligence,Java Virtual Machine",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1887,7 +1733,7 @@
     "data_topics": "python,women-in-computing,pyladies",
     "data_topic_names": "Python,Women in Computing,PyLadies",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1943,7 +1789,7 @@
     "data_topics": "half-marathon,professional-networking,entrepreneurship,entrepreneur-networking,startup-businesses,founders,marathon,san-francisco,running",
     "data_topic_names": "Half Marathon,Professional Networking,Entrepreneurship,Entrepreneur Networking,Startup Businesses,Founders,Marathon,San Francisco,Running",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1957,7 +1803,7 @@
     "data_topics": "new-technology,web-development,online-marketing,computer-programming,software-development",
     "data_topic_names": "New Technology,Web Development,Online Marketing,Computer Programming,Software Development",
     "language": "Japanese",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1971,7 +1817,7 @@
     "data_topics": "new-in-town,nightlife,social-networking,international-friends,language-exchange",
     "data_topic_names": "New In Town,Nightlife,Social Networking,International Friends,Language Exchange",
     "language": "Japanese",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1985,7 +1831,7 @@
     "data_topics": "web-development,php-framework,php,php-cms,artificial-intelligence",
     "data_topic_names": "Web Development,PHP Framework,PHP,PHP CMS,Artificial Intelligence",
     "language": "English",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -1999,7 +1845,21 @@
     "data_topics": "make-new-friends,fun-times,social-networking,eating-drinking,bbq",
     "data_topic_names": "Make New Friends,Fun Times,Social Networking,Eating & Drinking,BBQ",
     "language": "Chinese",
-    "totalCount": 9
+    "totalCount": 0
+  },
+  {
+    "card_type": "online",
+    "badge_text": "Online",
+    "date_str": "2026-12-05",
+    "utc_datetime": "2026-12-05T19:00:00+05:30",
+    "event_url": "https://www.meetup.com/bangalore-compilers-meetup-group/events/317607037/",
+    "title": "VxLang: A systems programming language for heterogeneous computing | Online Only",
+    "group_name": "LLVM Social",
+    "group_url": "https://www.meetup.com/bangalore-compilers-meetup-group",
+    "data_topics": "c-c-,programming-languages,compilers,parallel-programming,machine-learning",
+    "data_topic_names": "C & C++,Programming Languages,Compilers,Parallel Programming,Machine Learning",
+    "language": "English",
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2013,7 +1873,7 @@
     "data_topics": "game-programming,computer-programming,mobile-game-development,rust,rustlang",
     "data_topic_names": "Game Programming,Computer Programming,Mobile Game Development,Rust,Rustlang",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2027,7 +1887,7 @@
     "data_topics": "python,open-source,computer-programming,data-science,women-in-technology",
     "data_topic_names": "Python,Open Source,Computer Programming,Data Science,Women in Technology",
     "language": "English",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2069,7 +1929,7 @@
     "data_topics": "python,django,web-development,computer-programming,software-development",
     "data_topic_names": "Python,Django,Web Development,Computer Programming,Software Development",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2083,7 +1943,7 @@
     "data_topics": "web-development,computer-programming,software-development",
     "data_topic_names": "Web Development,Computer Programming,Software Development",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2097,7 +1957,7 @@
     "data_topics": "study-group,english",
     "data_topic_names": "Study Group,English",
     "language": "Japanese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2125,7 +1985,7 @@
     "data_topics": "mandarin,chinese-language,language-culture,taiwan,mandarin-learning",
     "data_topic_names": "Mandarin,Chinese Language,Language & Culture,Taiwan,Mandarin Learning",
     "language": "Japanese",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2139,7 +1999,7 @@
     "data_topics": "pizza,natural-language-processing,parties-socializing,language-learning,english,japanese,language-culture,language-exchange",
     "data_topic_names": "Pizza,Natural Language Processing,Parties & Socializing,Language Learning,English,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2209,7 +2069,7 @@
     "data_topics": "learning,japanese-culture,culture-exchange,esl-teachers,english,japanese,multicultural,japanese-english-language-exchange,culture,language-exchange,practice-english",
     "data_topic_names": "Learning,Japanese Culture,Culture Exchange,ESL Teachers,English,Japanese,Multicultural,Japanese & English Language Exchange,Culture,Language Exchange,Practice English",
     "language": "Japanese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2237,7 +2097,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,microsoft-dynamics,dynamics-365,microsoft-power-platform",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,Microsoft Dynamics,Dynamics 365,Microsoft Power Platform",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2265,7 +2125,7 @@
     "data_topics": "open-source,professional-networking,programming-languages,entrepreneur-networking,social-networking,functional-programming,computer-programming,software-development",
     "data_topic_names": "Open Source,Professional Networking,Programming Languages,Entrepreneur Networking,Social Networking,Functional Programming,Computer Programming,Software Development",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2279,7 +2139,21 @@
     "data_topics": "web-development,philippines,cms-content-management-systems-,php,drupal",
     "data_topic_names": "Web Development,Philippines,CMS (Content Management Systems),PHP,Drupal",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-07",
+    "utc_datetime": "2026-12-07T17:30:00.000Z",
+    "event_url": "https://luma.com/claude-f7bl",
+    "title": "AI in Production: 2026 in Review, 2027 Ahead",
+    "group_name": "Claude Community Events",
+    "group_url": "https://lu.ma/claudecommunity",
+    "data_topics": "ai",
+    "data_topic_names": "AI",
+    "language": "English",
+    "totalCount": null
   },
   {
     "card_type": "online",
@@ -2307,7 +2181,7 @@
     "data_topics": "ruby,web-development,women-s-empowerment,computer-programming,zurich",
     "data_topic_names": "Ruby,Web Development,Women's Empowerment,Computer Programming,Zurich",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2321,7 +2195,7 @@
     "data_topics": "php-application-development,software-architecture,computer-programming,education-technology,php",
     "data_topic_names": "PHP Application Development,Software Architecture,Computer Programming,Education & Technology,PHP",
     "language": "French",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2335,7 +2209,7 @@
     "data_topics": "study-group,agile-testing,software-development,education-technology,scrum,test-driven-development,software-qa-and-testing",
     "data_topic_names": "Study Group,Agile Testing,Software Development,Education & Technology,Scrum,Test Driven Development,Software QA and Testing",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2349,7 +2223,7 @@
     "data_topics": "team-work,motivation-success,leadership,happiness,management-3-0",
     "data_topic_names": "Team Work,Motivation & Success,Leadership,Happiness,Management 3.0",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2363,7 +2237,7 @@
     "data_topics": "change-management,management-3-0,agile-leadership,artificial-intelligence,agile-coaching",
     "data_topic_names": "Change Management,Management 3.0,Agile Leadership,Artificial Intelligence,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2377,7 +2251,7 @@
     "data_topics": "python,open-source,django,web-development,programming-languages,technology,functional-programming,computer-programming,software-development,web-technology,python-web-development,open-source-python,geek-culture",
     "data_topic_names": "Python,Open Source,Django,Web Development,Programming Languages,Technology,Functional Programming,Computer Programming,Software Development,Web Technology,Python Web Development,Open Source Python,Geek Culture",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2461,7 +2335,21 @@
     "data_topics": "open-source,new-technology,html-css,web-technology,ai-ml",
     "data_topic_names": "Open Source,New Technology,HTML & CSS,Web Technology,AI/ML",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
+  },
+  {
+    "card_type": "online",
+    "badge_text": "Online",
+    "date_str": "2026-12-08",
+    "utc_datetime": "2026-12-08T11:00:00.000Z",
+    "event_url": "https://luma.com/claude-x56a",
+    "title": "Munich | Making AI adoption stick",
+    "group_name": "Claude Community Events",
+    "group_url": "https://lu.ma/claudecommunity",
+    "data_topics": "ai",
+    "data_topic_names": "AI",
+    "language": "English",
+    "totalCount": null
   },
   {
     "card_type": "in-person",
@@ -2503,7 +2391,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,erp-software,microsoft-dynamics",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,ERP Software,Microsoft Dynamics",
     "language": "English",
-    "totalCount": 12
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2545,7 +2433,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,erp-software,microsoft-dynamics",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,ERP Software,Microsoft Dynamics",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2573,7 +2461,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,erp-software,microsoft-dynamics",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,ERP Software,Microsoft Dynamics",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2587,7 +2475,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,erp-software,microsoft-dynamics",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,ERP Software,Microsoft Dynamics",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2601,7 +2489,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,erp-software,microsoft-dynamics",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,ERP Software,Microsoft Dynamics",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2615,7 +2503,7 @@
     "data_topics": "microsoft,crm-customer-relationship-management,erp-software,microsoft-dynamics",
     "data_topic_names": "Microsoft,CRM/Customer Relationship Management,ERP Software,Microsoft Dynamics",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2657,7 +2545,7 @@
     "data_topics": "open-source,java,software-development,artificial-intelligence",
     "data_topic_names": "Open Source,Java,Software Development,Artificial Intelligence",
     "language": "English",
-    "totalCount": 22
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2685,7 +2573,7 @@
     "data_topics": "open-source,computer-programming,linux-users",
     "data_topic_names": "Open Source,Computer Programming,Linux Users",
     "language": "German",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2699,7 +2587,7 @@
     "data_topics": "python,open-source,paper-crafts,women-programmers",
     "data_topic_names": "Python,Open Source,Paper Crafts,Women Programmers",
     "language": "English",
-    "totalCount": 18
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2713,7 +2601,7 @@
     "data_topics": "new-technology,programming-languages,computer-programming,rust",
     "data_topic_names": "New Technology,Programming Languages,Computer Programming,Rust",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2727,7 +2615,7 @@
     "data_topics": "computer-programming,hacking,lisp,emacs-lisp",
     "data_topic_names": "Computer Programming,Hacking,Lisp,Emacs Lisp",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2741,7 +2629,7 @@
     "data_topics": "open-source,cloud-computing,continuous-integration,configuration-management,devops,infrastructure-as-code,continuous-delivery,continuous-deployment,docker,kubernetes,devops-automation,containers",
     "data_topic_names": "Open Source,Cloud Computing,Continuous Integration,Configuration Management,DevOps,Infrastructure as Code,Continuous Delivery,Continuous Deployment,Docker,Kubernetes,DevOps Automation,Containers",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2755,7 +2643,7 @@
     "data_topics": "database-administrator,database-development,sql-server",
     "data_topic_names": "Database Administrator,Database Development,SQL Server",
     "language": "English",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2769,7 +2657,7 @@
     "data_topics": "web-development,php-application-development,computer-programming,php-framework,php",
     "data_topic_names": "Web Development,PHP Application Development,Computer Programming,PHP Framework,PHP",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2783,7 +2671,7 @@
     "data_topics": "open-source,new-technology,programming-languages,computer-programming,java,jvm-languages,software-development,geek-culture",
     "data_topic_names": "Open Source,New Technology,Programming Languages,Computer Programming,Java,JVM Languages,Software Development,Geek Culture",
     "language": "French",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2797,7 +2685,7 @@
     "data_topics": "database-professionals,open-source,postgresql,database-development",
     "data_topic_names": "Database Professionals,Open Source,PostgreSQL,Database Development",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2825,7 +2713,7 @@
     "data_topics": "web-development,front-end-development,javascript-libraries,javascript",
     "data_topic_names": "Web Development,Front-end Development,JavaScript Libraries,JavaScript",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2839,7 +2727,7 @@
     "data_topics": "python,open-source,artificial-intelligence-applications,software-development,artificial-intelligence",
     "data_topic_names": "Python,Open Source,Artificial Intelligence Applications,Software Development,Artificial Intelligence",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2853,7 +2741,7 @@
     "data_topics": "database-professionals,data-visualization,statistical-computing,machine-learning,data-analytics",
     "data_topic_names": "Database Professionals,Data Visualization,Statistical Computing,Machine Learning,Data Analytics",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2867,7 +2755,7 @@
     "data_topics": "social,computer-programming,software-development,artificial-intelligence,javascript",
     "data_topic_names": "Social,Computer Programming,Software Development,Artificial Intelligence,JavaScript",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -2909,7 +2797,7 @@
     "data_topics": "open-source,postgresql,stream-processing,apache-kafka,apache-flink",
     "data_topic_names": "Open Source,PostgreSQL,Stream Processing,Apache Kafka,Apache Flink",
     "language": "English",
-    "totalCount": 49
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2923,7 +2811,7 @@
     "data_topics": "business-strategy,venture-capital,professional-networking,entrepreneurship,social-innovation,social-entrepreneurship,startup-businesses,design-thinking,innovation,startup-incubation,technology-startups",
     "data_topic_names": "Business Strategy,Venture Capital,Professional Networking,Entrepreneurship,Social Innovation,Social Entrepreneurship,Startup Businesses,Design Thinking,Innovation,Startup Incubation,Technology Startups",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -2965,7 +2853,7 @@
     "data_topics": "data-visualization,data-mining,open-data,programming-in-r,data-analytics",
     "data_topic_names": "Data Visualization,Data Mining,Open Data,Programming in R,Data Analytics",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -3007,7 +2895,7 @@
     "data_topics": "business-intelligence-data-warehousing,data-warehouse,elt,data-engineering,data-pipelines",
     "data_topic_names": "Business Intelligence & Data Warehousing,Data Warehouse,ELT,Data Engineering,Data Pipelines",
     "language": "English",
-    "totalCount": 32
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3021,7 +2909,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3035,7 +2923,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 30
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3063,7 +2951,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3077,7 +2965,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3091,7 +2979,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3105,7 +2993,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3119,7 +3007,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 37
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3133,7 +3021,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3147,7 +3035,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3161,7 +3049,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3175,7 +3063,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3189,7 +3077,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3203,7 +3091,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3217,7 +3105,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3231,7 +3119,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3245,7 +3133,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3259,7 +3147,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3273,7 +3161,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3301,7 +3189,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3315,7 +3203,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3329,7 +3217,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3343,7 +3231,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3357,7 +3245,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3371,7 +3259,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3385,7 +3273,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3399,7 +3287,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3413,7 +3301,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3427,7 +3315,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3441,7 +3329,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3483,7 +3371,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3497,7 +3385,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 49
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3511,7 +3399,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3525,7 +3413,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3539,7 +3427,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3553,7 +3441,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3567,7 +3455,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3581,7 +3469,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3595,7 +3483,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3623,7 +3511,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3637,7 +3525,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3651,7 +3539,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3665,7 +3553,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3679,7 +3567,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3693,7 +3581,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3707,7 +3595,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3721,7 +3609,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3735,7 +3623,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3749,7 +3637,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3763,7 +3651,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3777,7 +3665,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3805,7 +3693,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3819,7 +3707,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3833,7 +3721,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 29
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3847,7 +3735,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3861,7 +3749,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3875,7 +3763,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3889,7 +3777,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3917,7 +3805,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3931,7 +3819,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3945,7 +3833,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3973,7 +3861,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -3987,7 +3875,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4001,7 +3889,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4015,7 +3903,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4029,7 +3917,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4043,7 +3931,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4057,7 +3945,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4071,7 +3959,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 18
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4085,7 +3973,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 16
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4099,7 +3987,7 @@
     "data_topics": "python,data-visualization,data-science,machine-learning,data-management",
     "data_topic_names": "Python,Data Visualization,Data Science,Machine Learning,Data Management",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4113,7 +4001,7 @@
     "data_topics": "sql,manufacturing-software,big-data,data-analytics,ai-ml",
     "data_topic_names": "SQL,Manufacturing Software,Big Data,Data Analytics,AI/ML",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4128,6 +4016,34 @@
     "data_topic_names": "AI",
     "language": "English",
     "totalCount": null
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-09",
+    "utc_datetime": "2026-12-09T17:30:00+02:00",
+    "event_url": "https://www.meetup.com/transylvania-java-user-group/events/317625076/",
+    "title": "TJUG 1226 - Spring Optimization With Vlad Mihalcea",
+    "group_name": "Transylvania Java User Group",
+    "group_url": "https://www.meetup.com/Transylvania-Java-User-Group",
+    "data_topics": "java-concurrency,software-development",
+    "data_topic_names": "Java Concurrency,Software Development",
+    "language": "English",
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-09",
+    "utc_datetime": "2026-12-09T17:00:00+01:00",
+    "event_url": "https://www.meetup.com/node-code-frankfurt/events/317632822/",
+    "title": "Hangout - Xmas Crafting Edition",
+    "group_name": "NODE+CODE Frankfurt",
+    "group_url": "https://www.meetup.com/node-code-frankfurt",
+    "data_topics": "makers,art-technology,afterwork,upcycling-repurposing-redesign,trash-repurposing-recycling",
+    "data_topic_names": "Makers,Art & Technology,Afterwork,Upcycling Repurposing Redesign,Trash Repurposing & Recycling",
+    "language": "English",
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4155,7 +4071,7 @@
     "data_topics": "decentralized-systems-applications,software-development,smart-contracts,blockchain,ethereum",
     "data_topic_names": "Decentralized Systems & Applications,Software Development,Smart Contracts,Blockchain,Ethereum",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4169,7 +4085,7 @@
     "data_topics": "business-intelligence,sql,data-engineering",
     "data_topic_names": "Business Intelligence,SQL,Data Engineering",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4183,7 +4099,7 @@
     "data_topics": "web-design,css,html-css,html5,javascript-frameworks",
     "data_topic_names": "Web Design,CSS,HTML & CSS,HTML5,JavaScript Frameworks",
     "language": "Czech",
-    "totalCount": 77
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4211,7 +4127,7 @@
     "data_topics": "linux,open-source,functional-programming,software-development,infrastructure-as-code",
     "data_topic_names": "Linux,Open Source,Functional Programming,Software Development,Infrastructure as Code",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4225,7 +4141,7 @@
     "data_topics": "community,music,sewing,computer-programming,hackers-and-makers,socializing,electronics,art-technology,computer-security,cybersecurity,courses-and-workshops,pcb-design,woodworking,3d-printing,woodworking-metalworking",
     "data_topic_names": "Community,Music,Sewing,Computer Programming,Hackers and Makers,Socializing,Electronics,Art & Technology,Computer Security,Cybersecurity,Courses and Workshops,PCB Design,Woodworking,3D Printing,Woodworking / Metalworking",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4239,7 +4155,7 @@
     "data_topics": "java,artificial-intelligence-applications,artificial-intelligence-machine-learning-robotics,artificial-intelligence,future-progress-in-artificial-intelligence",
     "data_topic_names": "Java,Artificial Intelligence Applications,Artificial Intelligence Machine Learning Robotics,Artificial Intelligence,Future Progress in Artificial Intelligence",
     "language": "German",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4253,7 +4169,7 @@
     "data_topics": "web-development,technology,ai-and-society,artificial-intelligence-machine-learning-robotics,javascript",
     "data_topic_names": "Web Development,Technology,AI and Society,Artificial Intelligence Machine Learning Robotics,JavaScript",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4281,7 +4197,7 @@
     "data_topics": "python,open-source,django,web-development,software-development",
     "data_topic_names": "Python,Open Source,Django,Web Development,Software Development",
     "language": "English",
-    "totalCount": 34
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4295,7 +4211,7 @@
     "data_topics": "web-development,php-application-development,api,php,laravel",
     "data_topic_names": "Web Development,PHP Application Development,API,PHP,Laravel",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4309,7 +4225,7 @@
     "data_topics": "-net,c-,artificial-intelligence-applications,software-development,artificial-intelligence",
     "data_topic_names": ".NET,C#,Artificial Intelligence Applications,Software Development,Artificial Intelligence",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4323,7 +4239,7 @@
     "data_topics": "database-professionals,open-source,postgresql",
     "data_topic_names": "Database Professionals,Open Source,PostgreSQL",
     "language": "English",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4337,7 +4253,7 @@
     "data_topics": "-net,database-professionals,c-,web-development,professional-networking,mobile-development,computer-programming,software-development,sql-server",
     "data_topic_names": ".NET,Database Professionals,C#,Web Development,Professional Networking,Mobile Development,Computer Programming,Software Development,SQL Server",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4351,7 +4267,7 @@
     "data_topics": "mysql,database-professionals,cloud-computing,sql,artificial-intelligence,newsql,big-data,serverless-computing,data-analytics,cloud-services,nosql",
     "data_topic_names": "MySQL,Database Professionals,Cloud Computing,SQL,Artificial Intelligence,NewSQL,Big Data,Serverless Computing,Data Analytics,Cloud Services,NoSQL",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4365,7 +4281,7 @@
     "data_topics": "front-end-development,mongodb,javascript",
     "data_topic_names": "Front-end Development,MongoDB,JavaScript",
     "language": "English",
-    "totalCount": 29
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4407,7 +4323,7 @@
     "data_topics": "cloud-computing,artificial-intelligence",
     "data_topic_names": "Cloud Computing,Artificial Intelligence",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4421,7 +4337,7 @@
     "data_topics": "artificial-intelligence,data-analytics",
     "data_topic_names": "Artificial Intelligence,Data Analytics",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4477,7 +4393,7 @@
     "data_topics": "open-source,olap,real-time-analytics,data-engineering,site-reliability-engineering-sre",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Data Engineering,Site Reliability Engineering (SRE)",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4491,7 +4407,7 @@
     "data_topics": "open-source,olap,real-time-analytics,data-engineering,site-reliability-engineering-sre",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Data Engineering,Site Reliability Engineering (SRE)",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4505,7 +4421,7 @@
     "data_topics": "open-source,olap,real-time-analytics,data-engineering,site-reliability-engineering-sre",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Data Engineering,Site Reliability Engineering (SRE)",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4519,7 +4435,7 @@
     "data_topics": "open-source,olap,real-time-analytics,data-engineering,site-reliability-engineering-sre",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Data Engineering,Site Reliability Engineering (SRE)",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4533,7 +4449,7 @@
     "data_topics": "open-source,olap,real-time-analytics,data-engineering,site-reliability-engineering-sre",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Data Engineering,Site Reliability Engineering (SRE)",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4547,7 +4463,7 @@
     "data_topics": "open-source,olap,real-time-analytics,data-engineering,site-reliability-engineering-sre",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Data Engineering,Site Reliability Engineering (SRE)",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4561,7 +4477,7 @@
     "data_topics": "open-source,technology,big-data,apache-kafka,apache-flink",
     "data_topic_names": "Open Source,Technology,Big Data,Apache Kafka,Apache Flink",
     "language": "English",
-    "totalCount": 24
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4575,7 +4491,7 @@
     "data_topics": "computer-programming,hacking,software-development,rust,rustlang",
     "data_topic_names": "Computer Programming,Hacking,Software Development,Rust,Rustlang",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4589,7 +4505,7 @@
     "data_topics": "new-technology,jvm-languages,software-development,kotlin",
     "data_topic_names": "New Technology,JVM Languages,Software Development,Kotlin",
     "language": "English",
-    "totalCount": 34
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4603,7 +4519,7 @@
     "data_topics": "web-design,new-technology,software-development,es6,javascript",
     "data_topic_names": "Web Design,New Technology,Software Development,ES6,JavaScript",
     "language": "Polish",
-    "totalCount": 42
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4617,7 +4533,7 @@
     "data_topics": "python,open-source,data-science,machine-learning,predictive-analytics",
     "data_topic_names": "Python,Open Source,Data Science,Machine Learning,Predictive Analytics",
     "language": "English",
-    "totalCount": 25
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4631,7 +4547,7 @@
     "data_topics": "open-source,web-development,functional-programming,computer-programming,front-end-development,distributed-systems,software-development,education-technology,asynchronous-programming,javascript-applications,backend,nodejs,javascript",
     "data_topic_names": "Open Source,Web Development,Functional Programming,Computer Programming,Front-end Development,Distributed Systems,Software Development,Education & Technology,Asynchronous Programming,JavaScript Applications,Backend,nodeJS,JavaScript",
     "language": "Russian",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4645,7 +4561,7 @@
     "data_topics": "database-professionals,postgresql,sql,json,database-development",
     "data_topic_names": "Database Professionals,PostgreSQL,SQL,JSON,Database Development",
     "language": "French",
-    "totalCount": 17
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4659,7 +4575,7 @@
     "data_topics": "php-application-development,computer-programming,software-development,education-technology,php",
     "data_topic_names": "PHP Application Development,Computer Programming,Software Development,Education & Technology,PHP",
     "language": "French",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4673,7 +4589,7 @@
     "data_topics": "web-development,api,php,web-application-security,symfony",
     "data_topic_names": "Web Development,API,PHP,Web Application Security,Symfony",
     "language": "French",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4687,7 +4603,7 @@
     "data_topics": "open-source,olap,real-time-analytics,site-reliability-engineering-sre,software-engineering",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Site Reliability Engineering (SRE),Software Engineering",
     "language": "English",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4701,7 +4617,7 @@
     "data_topics": "open-source,olap,real-time-analytics,site-reliability-engineering-sre,software-engineering",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Site Reliability Engineering (SRE),Software Engineering",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4715,7 +4631,7 @@
     "data_topics": "open-source,olap,real-time-analytics,site-reliability-engineering-sre,software-engineering",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Site Reliability Engineering (SRE),Software Engineering",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4729,7 +4645,7 @@
     "data_topics": "open-source,olap,real-time-analytics,site-reliability-engineering-sre,software-engineering",
     "data_topic_names": "Open Source,OLAP,Real Time Analytics,Site Reliability Engineering (SRE),Software Engineering",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4743,7 +4659,7 @@
     "data_topics": "open-source,cloud-computing,continuous-integration,configuration-management,devops,infrastructure-as-code,continuous-delivery,continuous-deployment,docker,kubernetes,devops-automation,containers",
     "data_topic_names": "Open Source,Cloud Computing,Continuous Integration,Configuration Management,DevOps,Infrastructure as Code,Continuous Delivery,Continuous Deployment,Docker,Kubernetes,DevOps Automation,Containers",
     "language": "English",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4771,7 +4687,21 @@
     "data_topics": "open-source,web-development,php",
     "data_topic_names": "Open Source,Web Development,PHP",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-10",
+    "utc_datetime": "2026-12-10T19:00:00+01:00",
+    "event_url": "https://www.meetup.com/pyladies-berlin/events/317626836/",
+    "title": "PyLadies x Python Users in Berlin Xmas Party @ c-base",
+    "group_name": "PyLadies Berlin",
+    "group_url": "https://www.meetup.com/pyladies-berlin",
+    "data_topics": "python,open-source-python,women-programmers",
+    "data_topic_names": "Python,Open Source Python,Women Programmers",
+    "language": "English",
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4785,7 +4715,7 @@
     "data_topics": "c-c-,open-source,programming-languages,compilers,tech-talks",
     "data_topic_names": "C & C++,Open Source,Programming Languages,Compilers,Tech Talks",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4827,7 +4757,7 @@
     "data_topics": "business-strategy,venture-capital,professional-networking,entrepreneurship,social-innovation,social-entrepreneurship,startup-businesses,design-thinking,innovation,startup-incubation,technology-startups",
     "data_topic_names": "Business Strategy,Venture Capital,Professional Networking,Entrepreneurship,Social Innovation,Social Entrepreneurship,Startup Businesses,Design Thinking,Innovation,Startup Incubation,Technology Startups",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4855,7 +4785,7 @@
     "data_topics": "python,open-source,business-intelligence,cloud-computing,computer-programming,data-visualization,data-mining,data-science,software-development,data-science-using-python,machine-learning,python-web-development,big-data,julia-programming-language,data-analytics",
     "data_topic_names": "Python,Open Source,Business Intelligence,Cloud Computing,Computer Programming,Data Visualization,Data Mining,Data Science,Software Development,Data Science using Python,Machine Learning,Python Web Development,Big Data,Julia Programming Language,Data Analytics",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4869,7 +4799,7 @@
     "data_topics": "lamp,computer-programming,wordpress,php,drupal",
     "data_topic_names": "LAMP,Computer Programming,WordPress,PHP,Drupal",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4883,7 +4813,7 @@
     "data_topics": "php-application-development,computer-programming,php-framework,php,beginner-php-programming",
     "data_topic_names": "PHP Application Development,Computer Programming,PHP Framework,PHP,Beginner PHP Programming",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4897,7 +4827,7 @@
     "data_topics": "computer-programming,software-development,education-technology,rust",
     "data_topic_names": "Computer Programming,Software Development,Education & Technology,Rust",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4911,7 +4841,7 @@
     "data_topics": "programming-languages,apple-software,mobile-development,ios-development,swift-language",
     "data_topic_names": "Programming Languages,Apple Software,Mobile Development,iOS Development,Swift Language",
     "language": "English",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -4925,7 +4855,7 @@
     "data_topics": "business-strategy,venture-capital,professional-networking,entrepreneurship,social-innovation,social-entrepreneurship,startup-businesses,design-thinking,innovation,startup-incubation,technology-startups",
     "data_topic_names": "Business Strategy,Venture Capital,Professional Networking,Entrepreneurship,Social Innovation,Social Entrepreneurship,Startup Businesses,Design Thinking,Innovation,Startup Incubation,Technology Startups",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4939,7 +4869,7 @@
     "data_topics": "pizza,natural-language-processing,parties-socializing,language-learning,english,japanese,language-culture,language-exchange",
     "data_topic_names": "Pizza,Natural Language Processing,Parties & Socializing,Language Learning,English,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4954,6 +4884,20 @@
     "data_topic_names": "AI",
     "language": "English",
     "totalCount": null
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-11",
+    "utc_datetime": "2026-12-11T19:00:00+01:00",
+    "event_url": "https://www.meetup.com/groupe-dutilisateurs-python-grenoble/events/317635206/",
+    "title": "Votre année Pythonique 2026",
+    "group_name": "Python - Grenoble",
+    "group_url": "https://www.meetup.com/groupe-dutilisateurs-python-grenoble",
+    "data_topics": "python,open-source,computer-programming,data-science",
+    "data_topic_names": "Python,Open Source,Computer Programming,Data Science",
+    "language": "French",
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4981,7 +4925,7 @@
     "data_topics": "book-club,reading",
     "data_topic_names": "Book Club,Reading",
     "language": "Chinese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -4995,7 +4939,7 @@
     "data_topics": "python,open-source,programming-languages,data-analytics",
     "data_topic_names": "Python,Open Source,Programming Languages,Data Analytics",
     "language": "English",
-    "totalCount": 70
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5009,7 +4953,7 @@
     "data_topics": "open-source,technology,stream-processing,apache-kafka,apache-flink",
     "data_topic_names": "Open Source,Technology,Stream Processing,Apache Kafka,Apache Flink",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5023,7 +4967,7 @@
     "data_topics": "half-marathon,professional-networking,entrepreneurship,entrepreneur-networking,startup-businesses,founders,marathon,san-francisco,running",
     "data_topic_names": "Half Marathon,Professional Networking,Entrepreneurship,Entrepreneur Networking,Startup Businesses,Founders,Marathon,San Francisco,Running",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5037,7 +4981,7 @@
     "data_topics": "mandarin,chinese-language,language-culture,taiwan,mandarin-learning",
     "data_topic_names": "Mandarin,Chinese Language,Language & Culture,Taiwan,Mandarin Learning",
     "language": "Japanese",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5051,7 +4995,7 @@
     "data_topics": "taiwanese-language,culture-exchange,chinese-language,china,international-friends,japanese,language-culture,taiwan,mandarin-learning",
     "data_topic_names": "Taiwanese Language,Culture Exchange,Chinese Language,China,International Friends,Japanese,Language & Culture,Taiwan,Mandarin Learning",
     "language": "Japanese",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5065,7 +5009,7 @@
     "data_topics": "leadership-development,organization-development,management-3-0,artificial-intelligence,agile-coaching",
     "data_topic_names": "Leadership Development,Organization Development,Management 3.0,Artificial Intelligence,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5079,7 +5023,7 @@
     "data_topics": "organization-development,management-3-0,agile-leadership,artificial-intelligence,agile-coaching",
     "data_topic_names": "Organization Development,Management 3.0,Agile Leadership,Artificial Intelligence,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5093,7 +5037,7 @@
     "data_topics": "organization-development,change-management,management-3-0,agile-and-scrum,agile-coaching",
     "data_topic_names": "Organization Development,Change Management,Management 3.0,Agile and Scrum,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5107,7 +5051,7 @@
     "data_topics": "linux,python,open-source,django,web-development,computer-programming,software-development,agile-and-scrum,python-web-development",
     "data_topic_names": "Linux,Python,Open Source,Django,Web Development,Computer Programming,Software Development,Agile and Scrum,Python Web Development",
     "language": "English",
-    "totalCount": 31
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5135,7 +5079,7 @@
     "data_topics": "game-programming,computer-programming,mobile-game-development,rust,rustlang",
     "data_topic_names": "Game Programming,Computer Programming,Mobile Game Development,Rust,Rustlang",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5247,7 +5191,7 @@
     "data_topics": "python,django,web-development,computer-programming,software-development",
     "data_topic_names": "Python,Django,Web Development,Computer Programming,Software Development",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5261,21 +5205,21 @@
     "data_topics": "study-group,english",
     "data_topic_names": "Study Group,English",
     "language": "Japanese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
     "badge_text": "In-Person",
     "date_str": "2026-12-13",
     "utc_datetime": "2026-12-13T14:00:00+11:00",
-    "event_url": "https://www.meetup.com/melborn%E3%83%A1%E3%82%A4%E3%83%84/events/rdkfcvyjcqbrb/",
+    "event_url": "https://www.meetup.com/melborn%E3%83%A1%E3%82%A4%E3%83%84/events/317626739/",
     "title": "🍹What About a Picnic!?🍹Language Exchange Event in Fitzroy Gardens (EN & JP)",
     "group_name": "Melbornメイツ",
     "group_url": "https://www.meetup.com/melbornメイツ",
     "data_topics": "pizza,natural-language-processing,parties-socializing,language-learning,english,japanese,language-culture,language-exchange",
     "data_topic_names": "Pizza,Natural Language Processing,Parties & Socializing,Language Learning,English,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5289,7 +5233,7 @@
     "data_topics": "social,new-in-town,travel,make-new-friends,fun-times,social-networking,eating-drinking,culture-exchange,coffeehouse,international-friends,english-as-a-second-language,english,japanese,language-culture,language-exchange",
     "data_topic_names": "Social,New In Town,Travel,Make New Friends,Fun Times,Social Networking,Eating & Drinking,Culture Exchange,Coffeehouse,International Friends,English as a Second Language,English,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 48
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5303,7 +5247,7 @@
     "data_topics": "web-design,open-source,seo-search-engine-optimization-,artificial-intelligence-machine-learning-robotics,wordpress",
     "data_topic_names": "Web Design,Open Source,SEO (Search Engine Optimization),Artificial Intelligence Machine Learning Robotics,WordPress",
     "language": "Chinese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5345,7 +5289,21 @@
     "data_topics": "new-technology,programming-languages,functional-programming,computer-programming,mathematics,test-automation,software-qa-and-testing,software-engineering",
     "data_topic_names": "New Technology,Programming Languages,Functional Programming,Computer Programming,Mathematics,Test Automation,Software QA and Testing,Software Engineering",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
+  },
+  {
+    "card_type": "online",
+    "badge_text": "Online",
+    "date_str": "2026-12-14",
+    "utc_datetime": "2026-12-14T12:15:00+13:00",
+    "event_url": "https://www.meetup.com/pythonnz-online/events/317638594/",
+    "title": "Python shop talk",
+    "group_name": "Python New Zealand - Online Events",
+    "group_url": "https://www.meetup.com/pythonnz-online",
+    "data_topics": "python,professional-networking,it-professionals,virtual-meetings,computer-programming",
+    "data_topic_names": "Python,Professional Networking,IT Professionals,Virtual Meetings,Computer Programming",
+    "language": "English",
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5359,7 +5317,7 @@
     "data_topics": "technology,front-end-development,technology-startups,software-development,angular,javascript",
     "data_topic_names": "Technology,Front-end Development,Technology Startups,Software Development,Angular,JavaScript",
     "language": "English",
-    "totalCount": 34
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5373,7 +5331,7 @@
     "data_topics": "web-development,online-marketing,technology,mobile-development,computer-programming,devops,front-end-development,ui-design,angular,ux-design,javascript,reactjs,redux,full-stack-development,ai-ml",
     "data_topic_names": "Web Development,Online Marketing,Technology,Mobile Development,Computer Programming,DevOps,Front-end Development,UI Design,Angular,UX Design,JavaScript,ReactJS,Redux,Full Stack Development,AI/ML",
     "language": "English",
-    "totalCount": 80
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5387,21 +5345,7 @@
     "data_topics": "rust,rustlang",
     "data_topic_names": "Rust,Rustlang",
     "language": "English",
-    "totalCount": 1
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-12-14",
-    "utc_datetime": "2026-12-14T18:00:00+02:00",
-    "event_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity/events/317537861/",
-    "title": "סדנת חשיפה לריתוך",
-    "group_name": "Makelab Israel for Innovation, Making and Creativity",
-    "group_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity",
-    "data_topics": "metalworking,crafts,makers,welding",
-    "data_topic_names": "Metalworking,Crafts,Makers,Welding",
-    "language": "Hebrew",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5415,7 +5359,7 @@
     "data_topics": "devops,software-development,artificial-intelligence,artificial-intelligence-programming,software-engineering",
     "data_topic_names": "DevOps,Software Development,Artificial Intelligence,Artificial Intelligence Programming,Software Engineering",
     "language": "English",
-    "totalCount": 17
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5429,7 +5373,7 @@
     "data_topics": "functional-programming,erlang-programming,software-development,fsharp",
     "data_topic_names": "Functional Programming,Erlang Programming,Software Development,FSharp",
     "language": "English",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5443,7 +5387,7 @@
     "data_topics": "clojure,christmas-caroling-music,beer,fsharp,scala",
     "data_topic_names": "Clojure,Christmas Caroling & Music,Beer,FSharp,Scala",
     "language": "English",
-    "totalCount": 16
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5457,7 +5401,7 @@
     "data_topics": "google,open-source,cloud-computing,web-development,android,android-development-operating-systems-technology,mobile-development,google-developer-group,computer-programming,html5,software-development,web-technology,big-data,google-cloud,progressive-web-apps",
     "data_topic_names": "Google,Open Source,Cloud Computing,Web Development,Android,Android Development Operating Systems Technology,Mobile Development,Google Developer Group,Computer Programming,HTML5,Software Development,Web Technology,Big Data,Google Cloud,Progressive Web Apps",
     "language": "Spanish",
-    "totalCount": 22
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5471,7 +5415,7 @@
     "data_topics": "python,open-source,new-technology,python-web-development,open-source-python",
     "data_topic_names": "Python,Open Source,New Technology,Python Web Development,Open Source Python",
     "language": "French",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5485,7 +5429,7 @@
     "data_topics": "python,data-science,data-science-using-python,machine-learning,open-source-python",
     "data_topic_names": "Python,Data Science,Data Science using Python,Machine Learning,Open Source Python",
     "language": "English",
-    "totalCount": 28
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5499,7 +5443,7 @@
     "data_topics": "web-development,artificial-intelligence-applications,artificial-intelligence,web-technology,javascript",
     "data_topic_names": "Web Development,Artificial Intelligence Applications,Artificial Intelligence,Web Technology,JavaScript",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5513,7 +5457,7 @@
     "data_topics": "database-professionals,postgresql,sql,database-administrator,microsoft-azure",
     "data_topic_names": "Database Professionals,PostgreSQL,SQL,Database Administrator,Microsoft Azure",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5527,7 +5471,7 @@
     "data_topics": "java,jvm-languages,software-development,test-driven-development,ai-ml",
     "data_topic_names": "Java,JVM Languages,Software Development,Test Driven Development,AI/ML",
     "language": "English",
-    "totalCount": 35
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5541,7 +5485,7 @@
     "data_topics": "change-management,change-leadership,management-3-0,agile-leadership,agile-coaching",
     "data_topic_names": "Change Management,Change Leadership,Management 3.0,Agile Leadership,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5569,7 +5513,7 @@
     "data_topics": "open-source,new-technology,github,software-engineers,software-development",
     "data_topic_names": "Open Source,New Technology,Github,Software Engineers,Software Development",
     "language": "English",
-    "totalCount": 24
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5583,21 +5527,7 @@
     "data_topics": "mongodb",
     "data_topic_names": "MongoDB",
     "language": "Korean",
-    "totalCount": 3
-  },
-  {
-    "card_type": "in-person",
-    "badge_text": "In-Person",
-    "date_str": "2026-12-15",
-    "utc_datetime": "2026-12-15T18:00:00+02:00",
-    "event_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity/events/317537864/",
-    "title": "סדנת חשיפה לריתוך",
-    "group_name": "Makelab Israel for Innovation, Making and Creativity",
-    "group_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity",
-    "data_topics": "metalworking,crafts,makers,welding",
-    "data_topic_names": "Metalworking,Crafts,Makers,Welding",
-    "language": "Hebrew",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5611,7 +5541,7 @@
     "data_topics": "functional-programming,software-development,scala",
     "data_topic_names": "Functional Programming,Software Development,Scala",
     "language": "English",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5625,7 +5555,7 @@
     "data_topics": "functional-programming,jvm-languages,distributed-systems,scala,big-data",
     "data_topic_names": "Functional Programming,JVM Languages,Distributed Systems,Scala,Big Data",
     "language": "English",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5653,7 +5583,7 @@
     "data_topics": "database-professionals,open-source,technology,sql,database-development",
     "data_topic_names": "Database Professionals,Open Source,Technology,SQL,Database Development",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5667,7 +5597,7 @@
     "data_topics": "c-c-,programming-languages,user-group,discussion-debate,software-development",
     "data_topic_names": "C & C++,Programming Languages,User Group,Discussion & Debate,Software Development",
     "language": "English",
-    "totalCount": 18
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5681,7 +5611,7 @@
     "data_topics": "madrid,artificial-intelligence,machine-learning,elasticsearch,kibana",
     "data_topic_names": "Madrid,Artificial Intelligence,Machine Learning,Elasticsearch,Kibana",
     "language": "Spanish",
-    "totalCount": 15
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5695,7 +5625,7 @@
     "data_topics": "open-source,cloud-computing,continuous-integration,configuration-management,devops,infrastructure-as-code,continuous-delivery,continuous-deployment,docker,kubernetes,devops-automation,containers",
     "data_topic_names": "Open Source,Cloud Computing,Continuous Integration,Configuration Management,DevOps,Infrastructure as Code,Continuous Delivery,Continuous Deployment,Docker,Kubernetes,DevOps Automation,Containers",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5835,7 +5765,7 @@
     "data_topics": "postgresql,artificial-intelligence",
     "data_topic_names": "PostgreSQL,Artificial Intelligence",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5905,7 +5835,7 @@
     "data_topics": "sql,database-administrator,advanced-sql-server,sql-server,sql-azure",
     "data_topic_names": "SQL,Database Administrator,Advanced SQL Server,SQL Server,SQL Azure",
     "language": "Spanish",
-    "totalCount": 12
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5933,7 +5863,7 @@
     "data_topics": "technology,computer-programming,ai-and-society,artificial-intelligence-machine-learning-robotics,web-technology",
     "data_topic_names": "Technology,Computer Programming,AI and Society,Artificial Intelligence Machine Learning Robotics,Web Technology",
     "language": "Spanish",
-    "totalCount": 48
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5947,7 +5877,7 @@
     "data_topics": "change-management,change-leadership,management-3-0,agile-leadership,agile-coaching",
     "data_topic_names": "Change Management,Change Leadership,Management 3.0,Agile Leadership,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5961,7 +5891,7 @@
     "data_topics": "create-positive-change,leadership,change-management,management-3-0,agile-coaching",
     "data_topic_names": "Create Positive Change,Leadership,Change Management,Management 3.0,Agile Coaching",
     "language": "Spanish",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -5975,7 +5905,7 @@
     "data_topics": "business-strategy,venture-capital,professional-networking,entrepreneurship,social-innovation,social-entrepreneurship,startup-businesses,design-thinking,innovation,startup-incubation,technology-startups",
     "data_topic_names": "Business Strategy,Venture Capital,Professional Networking,Entrepreneurship,Social Innovation,Social Entrepreneurship,Startup Businesses,Design Thinking,Innovation,Startup Incubation,Technology Startups",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -5989,7 +5919,7 @@
     "data_topics": "new-technology,programming-languages,functional-programming,computer-programming,programming-in-r,systems-engineering,concurrent-programming,education-technology,rust,rustlang,learn-to-code",
     "data_topic_names": "New Technology,Programming Languages,Functional Programming,Computer Programming,Programming in R,Systems Engineering,Concurrent Programming,Education & Technology,Rust,Rustlang,Learn to Code",
     "language": "English",
-    "totalCount": 7
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6003,7 +5933,7 @@
     "data_topics": "software-development",
     "data_topic_names": "Software Development",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6017,7 +5947,7 @@
     "data_topics": "open-source,postgresql,microsoft-azure,big-data,data-management",
     "data_topic_names": "Open Source,PostgreSQL,Microsoft Azure,Big Data,Data Management",
     "language": "English",
-    "totalCount": 47
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6031,7 +5961,7 @@
     "data_topics": "spirituality,peace,love-happiness,life-transformation,self-exploration,meditation,life-purpose",
     "data_topic_names": "Spirituality,Peace,Love & Happiness,Life Transformation,Self Exploration,Meditation,Life Purpose",
     "language": "Chinese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6045,7 +5975,7 @@
     "data_topics": "python,data-science,software-development,machine-learning,big-data",
     "data_topic_names": "Python,Data Science,Software Development,Machine Learning,Big Data",
     "language": "English",
-    "totalCount": 143
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6059,7 +5989,7 @@
     "data_topics": "game-programming,video-games,game-design,video-game-development,video-game-design",
     "data_topic_names": "Game Programming,Video Games,Game Design,Video Game Development,Video Game Design",
     "language": "English",
-    "totalCount": 42
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6087,7 +6017,7 @@
     "data_topics": "community,music,sewing,computer-programming,hackers-and-makers,socializing,electronics,art-technology,computer-security,cybersecurity,courses-and-workshops,pcb-design,woodworking,3d-printing,woodworking-metalworking",
     "data_topic_names": "Community,Music,Sewing,Computer Programming,Hackers and Makers,Socializing,Electronics,Art & Technology,Computer Security,Cybersecurity,Courses and Workshops,PCB Design,Woodworking,3D Printing,Woodworking / Metalworking",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6101,7 +6031,7 @@
     "data_topics": "python,open-source,data-science,deep-learning,machine-learning",
     "data_topic_names": "Python,Open Source,Data Science,Deep Learning,Machine Learning",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6115,7 +6045,7 @@
     "data_topics": "-net,c-,microsoft,software-development",
     "data_topic_names": ".NET,C#,Microsoft,Software Development",
     "language": "Italian",
-    "totalCount": 16
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6129,7 +6059,7 @@
     "data_topics": "new-technology,web-development,programming-languages,computer-programming,computer-science,software-development,backend",
     "data_topic_names": "New Technology,Web Development,Programming Languages,Computer Programming,Computer Science,Software Development,Backend",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6143,7 +6073,7 @@
     "data_topics": "open-source,personal-development,technology,software-architecture,php",
     "data_topic_names": "Open Source,Personal Development,Technology,Software Architecture,PHP",
     "language": "English",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6171,7 +6101,7 @@
     "data_topics": "open-source,cloud-computing,continuous-integration,configuration-management,devops,infrastructure-as-code,continuous-delivery,continuous-deployment,docker,kubernetes,devops-automation,containers",
     "data_topic_names": "Open Source,Cloud Computing,Continuous Integration,Configuration Management,DevOps,Infrastructure as Code,Continuous Delivery,Continuous Deployment,Docker,Kubernetes,DevOps Automation,Containers",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6185,7 +6115,7 @@
     "data_topics": "open-source,web-development,internet-of-things-iot,software-development,web-application,web-design-and-development,javascript",
     "data_topic_names": "Open Source,Web Development,Internet of Things (IOT),Software Development,Web Application,Web Design and Development,JavaScript",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6199,7 +6129,7 @@
     "data_topics": "open-source,programming-languages,technology,software-development,golang",
     "data_topic_names": "Open Source,Programming Languages,Technology,Software Development,Golang",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6227,7 +6157,7 @@
     "data_topics": "python,open-source,software-development,agile-and-scrum,javascript",
     "data_topic_names": "Python,Open Source,Software Development,Agile and Scrum,JavaScript",
     "language": "English",
-    "totalCount": 39
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6255,7 +6185,7 @@
     "data_topics": "python,tokyo",
     "data_topic_names": "Python,Tokyo",
     "language": "English",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6283,7 +6213,7 @@
     "data_topics": "web-development,programming-languages,android-development-operating-systems-technology,mobile-development,computer-programming,java,html5,software-development,application-development,information-technology",
     "data_topic_names": "Web Development,Programming Languages,Android Development Operating Systems Technology,Mobile Development,Computer Programming,Java,HTML5,Software Development,Application Development,Information Technology",
     "language": "Bokmal",
-    "totalCount": 13
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6297,7 +6227,7 @@
     "data_topics": "new-technology,makers,biotechnology",
     "data_topic_names": "New Technology,Makers,Biotechnology",
     "language": "Hebrew",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6311,7 +6241,21 @@
     "data_topics": "atlassian,github,software-development,artificial-intelligence,coding-dojos",
     "data_topic_names": "Atlassian,Github,Software Development,Artificial Intelligence,Coding Dojos",
     "language": "German",
-    "totalCount": 7
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-17",
+    "utc_datetime": "2026-12-17T18:00:00+01:00",
+    "event_url": "https://www.meetup.com/jug-hamburg/events/317629029/",
+    "title": "Wie ich agentische Softwareentwicklung lieben lernte",
+    "group_name": "Java User Group Hamburg",
+    "group_url": "https://www.meetup.com/jug-hamburg",
+    "data_topics": "open-source,web-development,programming-languages,continuous-integration,computer-programming,java,devops,software-development,web-technology,java-virtual-machine",
+    "data_topic_names": "Open Source,Web Development,Programming Languages,Continuous Integration,Computer Programming,Java,DevOps,Software Development,Web Technology,Java Virtual Machine",
+    "language": "German",
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6325,7 +6269,7 @@
     "data_topics": "open-source,web-development,functional-programming,computer-programming,front-end-development,distributed-systems,software-development,education-technology,asynchronous-programming,javascript-applications,backend,nodejs,javascript",
     "data_topic_names": "Open Source,Web Development,Functional Programming,Computer Programming,Front-end Development,Distributed Systems,Software Development,Education & Technology,Asynchronous Programming,JavaScript Applications,Backend,nodeJS,JavaScript",
     "language": "Russian",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6339,7 +6283,7 @@
     "data_topics": "web-development,php-application-development,software-development,php,web-technology",
     "data_topic_names": "Web Development,PHP Application Development,Software Development,PHP,Web Technology",
     "language": "English",
-    "totalCount": 12
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6353,7 +6297,7 @@
     "data_topics": "software-development,php,web-accessibility,artificial-intelligence,web-technology",
     "data_topic_names": "Software Development,PHP,Web Accessibility,Artificial Intelligence,Web Technology",
     "language": "French",
-    "totalCount": 10
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6367,7 +6311,7 @@
     "data_topics": "machine-learning,data-engineering,ai-ml",
     "data_topic_names": "Machine Learning,Data Engineering,AI/ML",
     "language": "English",
-    "totalCount": 32
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6381,7 +6325,7 @@
     "data_topics": "web-design,internet-professionals,lamp,web-development,content-management,cms-content-management-systems-,computer-programming,software-development,php,drupal,web-technology",
     "data_topic_names": "Web Design,Internet Professionals,LAMP,Web Development,Content Management,CMS (Content Management Systems),Computer Programming,Software Development,PHP,Drupal,Web Technology",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6395,7 +6339,7 @@
     "data_topics": "-net,c-,web-development,asp-net,ado-net-entity-framework,computer-programming,software-development,microsoft-azure",
     "data_topic_names": ".NET,C#,Web Development,ASP.NET,ADO.NET Entity Framework,Computer Programming,Software Development,Microsoft Azure",
     "language": "English",
-    "totalCount": 26
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6409,7 +6353,7 @@
     "data_topics": "python,software-development",
     "data_topic_names": "Python,Software Development",
     "language": "English",
-    "totalCount": 8
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6423,7 +6367,7 @@
     "data_topics": "new-technology,computer-programming,compilers,artificial-intelligence",
     "data_topic_names": "New Technology,Computer Programming,Compilers,Artificial Intelligence",
     "language": "English",
-    "totalCount": 19
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6451,7 +6395,7 @@
     "data_topics": "buddhist-meditation,spiritual-growth,meditation,kadampa-buddhism,buddhism",
     "data_topic_names": "Buddhist Meditation,Spiritual Growth,Meditation,Kadampa Buddhism,Buddhism",
     "language": "Japanese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6465,7 +6409,7 @@
     "data_topics": "spirituality,peace,love-happiness,life-transformation,self-exploration,meditation,life-purpose",
     "data_topic_names": "Spirituality,Peace,Love & Happiness,Life Transformation,Self Exploration,Meditation,Life Purpose",
     "language": "Chinese",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6493,7 +6437,7 @@
     "data_topics": "social,travel,eating-drinking,coffeehouse,international-friends",
     "data_topic_names": "Social,Travel,Eating & Drinking,Coffeehouse,International Friends",
     "language": "Japanese",
-    "totalCount": 20
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6521,7 +6465,21 @@
     "data_topics": "half-marathon,professional-networking,entrepreneurship,entrepreneur-networking,startup-businesses,founders,marathon,san-francisco,running",
     "data_topic_names": "Half Marathon,Professional Networking,Entrepreneurship,Entrepreneur Networking,Startup Businesses,Founders,Marathon,San Francisco,Running",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-19",
+    "utc_datetime": "2026-12-19T17:00:00+09:00",
+    "event_url": "https://www.meetup.com/smallworld/events/317633548/",
+    "title": "The International Christmas Party – 国際交流クリスマスパーティー🎄",
+    "group_name": "Small World | International Events in Nagoya",
+    "group_url": "https://www.meetup.com/smallworld",
+    "data_topics": "new-in-town,nightlife,social-networking,international-friends,language-exchange",
+    "data_topic_names": "New In Town,Nightlife,Social Networking,International Friends,Language Exchange",
+    "language": "Japanese",
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6549,7 +6507,7 @@
     "data_topics": "open-source,new-technology,microsoft,saas-software-as-a-service-,crm-customer-relationship-management,microsoft-dynamics-ax,information-technology,erp-consulting,erp-software,technology-professionals,microsoft-dynamics,microsoft-power-platform",
     "data_topic_names": "Open Source,New Technology,Microsoft,SaaS (Software as a Service),CRM/Customer Relationship Management,Microsoft Dynamics AX,Information Technology,ERP Consulting,ERP Software,Technology Professionals,Microsoft Dynamics,Microsoft Power Platform",
     "language": "English",
-    "totalCount": 70
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6563,7 +6521,7 @@
     "data_topics": "thai-food,thailand,japanese,language-culture,thai-language-and-culture",
     "data_topic_names": "Thai Food,Thailand,Japanese,Language & Culture,Thai Language and Culture",
     "language": "Japanese",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6577,7 +6535,7 @@
     "data_topics": "new-in-town,make-new-friends,fun-times,social-networking,karaoke",
     "data_topic_names": "New In Town,Make New Friends,Fun Times,Social Networking,Karaoke",
     "language": "Chinese",
-    "totalCount": 12
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6605,7 +6563,7 @@
     "data_topics": "fun-times,social-networking,board-games,singing,bbq",
     "data_topic_names": "Fun Times,Social Networking,Board Games,Singing,BBQ",
     "language": "Chinese",
-    "totalCount": 38
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6640,14 +6598,14 @@
     "badge_text": "Online",
     "date_str": "2026-12-19",
     "utc_datetime": "2026-12-19T10:00:00-08:00",
-    "event_url": "https://www.meetup.com/pythonsd/events/nqgrvtyjcqbzb/",
+    "event_url": "https://www.meetup.com/pythonsd/events/317631468/",
     "title": "Online: SD Python Saturday Study Group",
     "group_name": "San Diego Python Users Group",
     "group_url": "https://www.meetup.com/pythonsd",
     "data_topics": "python,django,web-development,computer-programming,software-development",
     "data_topic_names": "Python,Django,Web Development,Computer Programming,Software Development",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6668,14 +6626,14 @@
     "badge_text": "In-Person",
     "date_str": "2026-12-19",
     "utc_datetime": "2026-12-19T13:15:00-08:00",
-    "event_url": "https://www.meetup.com/vegaspy/events/ldvcztyjcqbzb/",
+    "event_url": "https://www.meetup.com/vegaspy/events/317634068/",
     "title": "Monthly Meeting",
     "group_name": "VegasPy - Las Vegas Python User Group",
     "group_url": "https://www.meetup.com/vegaspy",
-    "data_topics": "python,web-development,computer-programming,software-development,python-web-development",
-    "data_topic_names": "Python,Web Development,Computer Programming,Software Development,Python Web Development",
+    "data_topics": "python,web-development,programming-languages,computer-programming,software-development,python-web-development",
+    "data_topic_names": "Python,Web Development,Programming Languages,Computer Programming,Software Development,Python Web Development",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6689,7 +6647,7 @@
     "data_topics": "study-group,english",
     "data_topic_names": "Study Group,English",
     "language": "Japanese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6703,7 +6661,7 @@
     "data_topics": "social-networking,japanese-food,international-friends,english-as-a-second-language,english,japanese,japanese-english-language-exchange,esl-practice",
     "data_topic_names": "Social Networking,Japanese Food,International Friends,English as a Second Language,English,Japanese,Japanese & English Language Exchange,ESL practice",
     "language": "Japanese",
-    "totalCount": 14
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6751,6 +6709,20 @@
     "card_type": "in-person",
     "badge_text": "In-Person",
     "date_str": "2026-12-20",
+    "utc_datetime": "2026-12-20T16:00:00+09:00",
+    "event_url": "https://www.meetup.com/smallworld/events/317633593/",
+    "title": "Chatterbox Language Exchange - 名古屋言語交流会🗣️",
+    "group_name": "Small World | International Events in Nagoya",
+    "group_url": "https://www.meetup.com/smallworld",
+    "data_topics": "new-in-town,expat,social-networking,esl-practice,language-exchange",
+    "data_topic_names": "New In Town,Expat,Social Networking,ESL practice,Language Exchange",
+    "language": "Japanese",
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-20",
     "utc_datetime": "2026-12-20T17:00:00+09:00",
     "event_url": "https://www.meetup.com/osaka-polyglots-meetup/events/317550987/",
     "title": "Chinese Cafe (中国語交流会) Place at B1 (地下一階)",
@@ -6759,7 +6731,7 @@
     "data_topics": "chinese-tea,chinese-culture,culture-exchange,chinese-language,language-culture",
     "data_topic_names": "Chinese Tea,Chinese Culture,Culture Exchange,Chinese Language,Language & Culture",
     "language": "Japanese",
-    "totalCount": 11
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6801,7 +6773,7 @@
     "data_topics": "english-as-a-second-language,english,japanese,language-culture,language-exchange",
     "data_topic_names": "English as a Second Language,English,Japanese,Language & Culture,Language Exchange",
     "language": "English",
-    "totalCount": 5
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6815,7 +6787,7 @@
     "data_topics": "digital-health,healthcare-it,innovation,health-2-0,healthcare-innovation",
     "data_topic_names": "Digital Health,Healthcare IT,Innovation,Health 2.0,Healthcare Innovation",
     "language": "English",
-    "totalCount": 26
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6829,7 +6801,21 @@
     "data_topics": "cad-design,3d-modeling,makers,3d,artificial-intelligence-applications",
     "data_topic_names": "CAD Design,3D Modeling,Makers,3D,Artificial Intelligence Applications",
     "language": "Hebrew",
-    "totalCount": 2
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-21",
+    "utc_datetime": "2026-12-21T17:30:00+02:00",
+    "event_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity/events/317628373/",
+    "title": "OnShape + AI קורס מידול בתלת מימד",
+    "group_name": "Makelab Israel for Innovation, Making and Creativity",
+    "group_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity",
+    "data_topics": "cad-design,3d-modeling,makers,3d,artificial-intelligence-applications",
+    "data_topic_names": "CAD Design,3D Modeling,Makers,3D,Artificial Intelligence Applications",
+    "language": "Hebrew",
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6857,7 +6843,7 @@
     "data_topics": "ui-ux-design,design-strategy,artificial-intelligence-applications,artificial-intelligence",
     "data_topic_names": "UI/UX Design,Design Strategy,Artificial Intelligence Applications,Artificial Intelligence",
     "language": "English",
-    "totalCount": 196
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6871,7 +6857,7 @@
     "data_topics": "computer-programming,software-engineers,software-development",
     "data_topic_names": "Computer Programming,Software Engineers,Software Development",
     "language": "Latin",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6885,7 +6871,7 @@
     "data_topics": "organizing,open-source,software-development,rust,rustlang",
     "data_topic_names": "Organizing,Open Source,Software Development,Rust,Rustlang",
     "language": "English",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6913,7 +6899,21 @@
     "data_topics": "speech-recognition,artificial-intelligence,web-technology,open-source-python",
     "data_topic_names": "Speech Recognition,Artificial Intelligence,Web Technology,Open Source Python",
     "language": "English",
-    "totalCount": 14
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-23",
+    "utc_datetime": "2026-12-23T17:00:00+02:00",
+    "event_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity/events/317628542/",
+    "title": "Gemini-ו ChatGPT מילים יוצרות בינה - סדנת הכרות עם",
+    "group_name": "Makelab Israel for Innovation, Making and Creativity",
+    "group_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity",
+    "data_topics": "artificial-intelligence",
+    "data_topic_names": "Artificial Intelligence",
+    "language": "Hebrew",
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6927,7 +6927,7 @@
     "data_topics": "community,music,sewing,computer-programming,hackers-and-makers,socializing,electronics,art-technology,computer-security,cybersecurity,courses-and-workshops,pcb-design,woodworking,3d-printing,woodworking-metalworking",
     "data_topic_names": "Community,Music,Sewing,Computer Programming,Hackers and Makers,Socializing,Electronics,Art & Technology,Computer Security,Cybersecurity,Courses and Workshops,PCB Design,Woodworking,3D Printing,Woodworking / Metalworking",
     "language": "English",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6941,7 +6941,7 @@
     "data_topics": "game-programming,video-games,independent-game-development,indie-games,video-game-development",
     "data_topic_names": "Game Programming,Video Games,Independent Game Development,Indie Games,Video Game Development",
     "language": "Hebrew",
-    "totalCount": 6
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -6955,7 +6955,7 @@
     "data_topics": "open-source,web-development,functional-programming,computer-programming,front-end-development,distributed-systems,software-development,education-technology,asynchronous-programming,javascript-applications,backend,nodejs,javascript",
     "data_topic_names": "Open Source,Web Development,Functional Programming,Computer Programming,Front-end Development,Distributed Systems,Software Development,Education & Technology,Asynchronous Programming,JavaScript Applications,Backend,nodeJS,JavaScript",
     "language": "Russian",
-    "totalCount": 1
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6969,7 +6969,7 @@
     "data_topics": "half-marathon,professional-networking,entrepreneurship,entrepreneur-networking,startup-businesses,founders,marathon,san-francisco,running",
     "data_topic_names": "Half Marathon,Professional Networking,Entrepreneurship,Entrepreneur Networking,Startup Businesses,Founders,Marathon,San Francisco,Running",
     "language": "English",
-    "totalCount": 3
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6983,7 +6983,7 @@
     "data_topics": "english-as-a-second-language,english,japanese,language-culture,language-exchange",
     "data_topic_names": "English as a Second Language,English,Japanese,Language & Culture,Language Exchange",
     "language": "Japanese",
-    "totalCount": 9
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -6997,7 +6997,7 @@
     "data_topics": "mandarin,chinese-language,language-culture,taiwan,mandarin-learning",
     "data_topic_names": "Mandarin,Chinese Language,Language & Culture,Taiwan,Mandarin Learning",
     "language": "Japanese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -7011,7 +7011,7 @@
     "data_topics": "taiwanese-language,culture-exchange,chinese-language,china,international-friends,japanese,language-culture,taiwan,mandarin-learning",
     "data_topic_names": "Taiwanese Language,Culture Exchange,Chinese Language,China,International Friends,Japanese,Language & Culture,Taiwan,Mandarin Learning",
     "language": "Japanese",
-    "totalCount": 2
+    "totalCount": 0
   },
   {
     "card_type": "in-person",
@@ -7025,7 +7025,7 @@
     "data_topics": "fun-times,social-networking,board-games,singing,bbq",
     "data_topic_names": "Fun Times,Social Networking,Board Games,Singing,BBQ",
     "language": "Chinese",
-    "totalCount": 30
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -7039,7 +7039,7 @@
     "data_topics": "python,django,web-development,computer-programming,software-development",
     "data_topic_names": "Python,Django,Web Development,Computer Programming,Software Development",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
   },
   {
     "card_type": "online",
@@ -7053,6 +7053,48 @@
     "data_topics": "english-as-a-second-language,english,japanese,language-culture,language-exchange",
     "data_topic_names": "English as a Second Language,English,Japanese,Language & Culture,Language Exchange",
     "language": "English",
-    "totalCount": 4
+    "totalCount": 0
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-29",
+    "utc_datetime": "2026-12-29T14:30:00+09:00",
+    "event_url": "https://www.meetup.com/%E3%83%A4%E3%83%9F%E3%83%88%E3%83%A2%E4%BA%A4%E6%B5%81%E4%BC%9A/events/317494869/",
+    "title": "【最大30名】心が疲れた人の交流会『ヤミトモ』《累計10,000名参加》◆1ドリンク付き",
+    "group_name": "ヤミトモ交流会",
+    "group_url": "https://www.meetup.com/ヤミトモ交流会",
+    "data_topics": "personal-growth,social-anxiety,mental-health-support,anxiety,mental-health-peer-support",
+    "data_topic_names": "Personal Growth,Social Anxiety,Mental Health Support,Anxiety,Mental Health Peer Support",
+    "language": "Japanese",
+    "totalCount": 0
+  },
+  {
+    "card_type": "online",
+    "badge_text": "Online",
+    "date_str": "2026-12-29",
+    "utc_datetime": "2026-12-29T08:00:00.000Z",
+    "event_url": "https://luma.com/3bg1uf62",
+    "title": "Wolysh - A Developer-First Shell Built in Zig - Damilare Osibanjo",
+    "group_name": "Zig Maven",
+    "group_url": "https://lu.ma/zig-maven",
+    "data_topics": "zig",
+    "data_topic_names": "Zig",
+    "language": "English",
+    "totalCount": null
+  },
+  {
+    "card_type": "in-person",
+    "badge_text": "In-Person",
+    "date_str": "2026-12-29",
+    "utc_datetime": "2026-12-29T18:00:00+02:00",
+    "event_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity/events/317537871/",
+    "title": "סדנת חשיפה לריתוך",
+    "group_name": "Makelab Israel for Innovation, Making and Creativity",
+    "group_url": "https://www.meetup.com/makelab-israel-for-innovation-making-and-creativity",
+    "data_topics": "metalworking,crafts,makers,welding",
+    "data_topic_names": "Metalworking,Crafts,Makers,Welding",
+    "language": "Hebrew",
+    "totalCount": 0
   }
 ]
