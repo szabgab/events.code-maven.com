@@ -1724,6 +1724,10 @@
     "link": "https://www.meetup.com/fullstack"
   },
   {
+    "name": "Full Stack Antwerp",
+    "link": "https://www.meetup.com/fullstackantwerp"
+  },
+  {
     "name": "Full Stack Eindhoven",
     "link": "https://www.meetup.com/full-stack-eindhoven"
   },
@@ -3838,10 +3842,6 @@
   {
     "name": "Phoenix JavaScript",
     "link": "https://www.meetup.com/phoenix-javascript"
-  },
-  {
-    "name": "PHP Antwerp",
-    "link": "https://www.meetup.com/php-antwerp"
   },
   {
     "name": "PHP Barcelona Meetup Group",
